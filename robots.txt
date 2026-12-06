@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nogdev.com.br/sitemap.xml
