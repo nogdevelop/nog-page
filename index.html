@@ -2,189 +2,214 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="NogDev - Consultoria especializada em desenvolvimento de software. Oferecemos soluções personalizadas e inovadoras para o sucesso digital de sua empresa.">
-    <meta name="keywords" content="consultoria de desenvolvimento de software, desenvolvimento ágil, soluções personalizadas, transformação digital, NogDev, software sob medida">
-    <meta name="author" content="NogDev - Consultoria de Desenvolvimento de Software">
-    <meta property="og:title" content="NogDev - Consultoria de Desenvolvimento de Software">
-    <meta property="og:description" content="A NogDev oferece consultoria especializada em desenvolvimento de software para empresas que buscam soluções tecnológicas inovadoras e personalizadas.">
-    <meta property="og:image" content="https://nogdev.com.br/images/nogdev-og-image.png">
-    <meta property="og:url" content="https://nogdev.com.br">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="canonical" href="https://nogdev.com.br">
-    <link rel="icon" href="favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, shrink-to-fit=no"
+      name="description"
+      content="A NogDev transforma ideias em soluções que alguém usa, e continua melhorando o produto depois da primeira versão."
     />
+    <meta name="author" content="NogDev" />
+    <meta property="og:title" content="NogDev — Entrega e evolução de produtos" />
+    <meta
+      property="og:description"
+      content="Produtos digitais na mão de quem usa, e melhores a cada versão. Software e inteligência artificial a serviço dessa entrega."
+    />
+    <meta property="og:url" content="https://nogdev.com.br" />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://nogdev.com.br" />
+    <link rel="icon" href="./assets/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" href="./assets/favicon/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=SUSE:wght@100..800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..600;1,9..144,500..600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap"
       rel="stylesheet"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css"
-      integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO"
-      crossorigin="anonymous"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="./assets/favicon/android-chrome-192x192.png"
-    />
-
     <link rel="stylesheet" href="style.css" />
-    <title>NogDev</title>
+    <title>NogDev — Entrega e evolução de produtos</title>
   </head>
-  <body class="home">
-    <section
-      id="principal"
-      class="row imagem-principal"
-      style="align-items: center; width: 100%"
-    >
-      <div
-        class="d-flex flex-column pr-0"
-        style="align-items: center; padding: 32px; gap: 56px"
-      >
-        <h2
-          style="
-            font-weight: 600;
-            font-size: clamp(1.2rem, 5vw, 2rem);
-            text-align: center;
-            width: 60%;
-          "
-        >
-          Soluções Tecnológicas que impulsionam o seu sucesso &#128640;
-        </h2>
+  <body>
+    <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+    <header class="header">
+      <a class="brand" href="#topo">
         <img
-          src="./assets/img/nog-logo-for-black.png"
-          alt="logo nog"
-          class="img-logo"
-          style="height: 220px; width: auto"
+          src="./assets/favicon/apple-touch-icon.png"
+          alt=""
+          width="36"
+          height="36"
         />
-        <div class="d-flex flex-column" style="gap: 20px">
-          <a href="#servicos" class="btn btn-principal">
-            Conheça nossos serviços
-          </a>
-          <a href="#valores" class="btn btn-secundario">
-            Saiba mais sobre os valores que cultivamos
-          </a>
-        </div>
-      </div>
-    </section>
-    <section
-      id="servicos"
-      class="w-100"
-      style="
-        min-height: 100vh;
-        height: auto;
-        background-color: #ddd;
-        color: var(--azul-padrao);
-      "
-    >
-      <h2 class="titulo">Nossos Serviços</h2>
-      <div id="conteudo-servicos" class="row align-items-center w-100">
-        <div class="d-flex flex-column col-md-6 col-12">
-          <img
-            src="./assets/img/servicos-img.png"
-            alt="imagem de serviços"
-            width="70%"
-            height="auto"
-            style="margin: 0 auto"
-          />
-        </div>
-        <div class="servicos-itens d-flex flex-column col-md-6 col-sm-12">
-          <article class="servicos-item py-4">
-            <h3 class="sub-titulo">Consultoria em TI</h3>
-            <span class="texto-simples"
-              >Nossa equipe especializada oferece consultoria em TI para
-              otimizar processos e alinhar a tecnologia às necessidades do seu
-              negócio. Desde a análise de infraestrutura até a escolha das
-              melhores soluções tecnológicas, ajudamos sua empresa a maximizar a
-              eficiência e reduzir custos com estratégias personalizadas.</span
-            >
-          </article>
-          <article class="servicos-item py-4">
-            <h3 class="sub-titulo">Desenvolvimento de Sistemas e Aplicações</h3>
-            <span class="texto-simples"
-              >Criamos soluções de software sob medida para atender às demandas
-              específicas do seu negócio. Nossa abordagem abrange desde o
-              levantamento de requisitos até a entrega final, sempre utilizando
-              as melhores práticas em desenvolvimento ágil para garantir
-              sistemas escaláveis, seguros e de alta performance.</span
-            >
-          </article>
-          <article class="servicos-item py-4">
-            <h3 class="sub-titulo">Construção de Serviços Web</h3>
-            <span class="texto-simples"
-              >Desenvolvemos serviços Web modernos e otimizados para atender as
-              diversas necessidades e plataformas da sua empresa,
-              proporcionando uma excelente experiência ao usuário e garantindo
-              que sua presença digital seja eficiente e impactante.</span
-            >
-          </article>
-        </div>
-      </div>
-    </section>
-    <section id="valores" class="container-fluid">
-      <h2 class="titulo">Os valores que cultivamos</h2>
-      <article
-        class="itens-valores row justify-content-center"
-        style="gap: 48px"
+        <span>NogDev</span>
+      </a>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
       >
-        <div class="item-valores d-flex flex-column col-md-3 col-sm-6 py-4">
-          <h2 class="sub-titulo">Ação</h2>
-          <p class="texto-simples">
-            Acreditamos que grandes ideias só se tornam realidade com atitude e proatividade. 
-            Agimos com foco, buscando sempre o resultado.
+        Menu
+      </button>
+      <nav id="menu" class="menu" aria-label="Seções">
+        <a href="#trabalho">Entrega</a>
+        <a href="#ia">IA</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" id="topo">
+        <div class="hero-copy">
+          <p class="eyebrow">Produtos digitais</p>
+          <h1>Transformamos ideias <em>em soluções.</em></h1>
+          <p class="lede">
+            Uma ideia vira uma solução que alguém usa. O produto segue
+            melhorando depois da primeira versão, e o software é o meio para
+            isso acontecer.
+          </p>
+          <div class="actions">
+            <a
+              class="button"
+              href="https://api.whatsapp.com/send?phone=5571981062929"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Conversar no WhatsApp</a
+            >
+            <a class="text-link" href="#trabalho">Ver a entrega</a>
+          </div>
+        </div>
+        <ol class="stack">
+          <li><a href="#trabalho">Entregar</a></li>
+          <li><a href="#jeito">Melhorar</a></li>
+          <li><a href="#ia">IA</a></li>
+        </ol>
+      </section>
+
+      <section class="work" id="trabalho">
+        <div class="section-head">
+          <p class="eyebrow">Entrega</p>
+          <h2>O que chega na mão de quem usa</h2>
+        </div>
+        <ol class="work-list">
+          <li>
+            <span class="num">01</span>
+            <div>
+              <h3>Primeira versão</h3>
+              <p>
+                O produto sai com o necessário para alguém usar de verdade. O
+                que entra fica escrito antes, e o software por trás existe para
+                essa entrega.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <div>
+              <h3>Uso do dia a dia</h3>
+              <p>
+                A experiência serve a tarefa de quem opera o produto. A
+                primeira versão já nasce pronta para a próxima melhoria, sem
+                recomeçar do zero.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <div>
+              <h3>IA a serviço do produto</h3>
+              <p>
+                Resumir, classificar, responder, sugerir o próximo passo. Cada
+                função nasce de uma tarefa real. Se não melhora o uso, não
+                entra.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="ai" id="ia">
+        <div class="ai-lead">
+          <p class="eyebrow">Inteligência artificial</p>
+          <h2>A IA acelera a entrega. Não decide o produto.</h2>
+          <p>
+            Ela encurta o caminho entre uma hipótese e uma versão que dá para
+            usar. O problema, o que entra e o que fica de fora continuam com
+            pessoas.
           </p>
         </div>
-        <div class="item-valores d-flex flex-column col-md-3 col-sm-6 py-4">
-          <h2 class="sub-titulo">Excelência</h2>
-          <p class="texto-simples">
-          Comprometidos com a qualidade, entregamos soluções inovadoras, 
-          baseadas em conhecimento e aperfeiçoamento contínuo.
-          </p>
+        <ul class="ai-points">
+          <li>
+            <h3>No ofício</h3>
+            <p>
+              Explorar caminhos, construir a versão, revisar e preparar testes.
+              A ferramenta acelera. A responsabilidade pelo produto fica com
+              quem entrega.
+            </p>
+          </li>
+          <li>
+            <h3>No produto</h3>
+            <p>
+              Assistentes e automações ligados a uma tarefa concreta: responder
+              uma dúvida, organizar uma informação, sugerir o próximo passo.
+              Se não muda o uso, não entra.
+            </p>
+          </li>
+          <li>
+            <h3>No critério</h3>
+            <p>
+              Cada melhoria tem uma razão clara. A inteligência artificial fica
+              onde o produto fica melhor, e sai de onde só adiciona ruído.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="way" id="jeito">
+        <div class="section-head">
+          <p class="eyebrow">Jeito</p>
+          <h2>Três combinados simples</h2>
         </div>
-        <div class="item-valores d-flex flex-column col-md-3 col-sm-6 py-4">
-          <h2 class="sub-titulo">Moralidade</h2>
-          <p class="texto-simples">
-            Operamos com integridade e respeito, 
-            garantindo que nossas ações sejam guiadas por princípios éticos sólidos e transparência.
-          </p>
+        <ul class="way-list">
+          <li>
+            <h3>Clareza</h3>
+            <p>O que será entregue fica escrito antes de começar.</p>
+          </li>
+          <li>
+            <h3>Cuidado</h3>
+            <p>O produto precisa continuar claro para quem vai melhorá-lo.</p>
+          </li>
+          <li>
+            <h3>Presença</h3>
+            <p>A entrega não termina na primeira versão. O produto segue.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="contact" id="contato">
+        <div>
+          <p class="eyebrow">Contato</p>
+          <h2>Vamos falar do produto.</h2>
+          <p>Conte o que você precisa entregar ou melhorar. Respondemos por aqui.</p>
         </div>
-      </article>
-    </section>
-    <footer class="d-flex flex-column align-items-center rodape">
-      <div class="d-flex flex-column card-contacts">
-        <h2 class="mb-5" style="font-size: 2rem; font-weight: 600">Contatos</h2>
-        <a
-          href="https://api.whatsapp.com/send?phone=5571981062929"
-          target="_blank"
-          class="texto-simples mb-4"
-          style="color: #ddd"
-          ><img src="./assets/ico/phone.svg" class="mr-3" />(71)98106-2929</a
-        >
-        <a
-          href="mailto:contato@nogdev.com.br"
-          class="texto-simples mt-0"
-          style="color: #ddd"
-          ><img
-            src="./assets/ico/email.svg"
-            class="mr-3"
-          />contato@nogdev.com.br</a
-        >
-      </div>
-      <span style="font-size: 1.2rem" class="pb-4">
-        ® 2024 NogDev | Desenvolvimento de Sistemas. Todos os direitos reservados.
-      </span>
+        <ul class="contact-list">
+          <li>
+            <a
+              href="https://api.whatsapp.com/send?phone=5571981062929"
+              target="_blank"
+              rel="noopener noreferrer"
+              >(71) 98106-2929</a
+            >
+            <span>WhatsApp</span>
+          </li>
+          <li>
+            <a href="mailto:contato@nogdev.com.br">contato@nogdev.com.br</a>
+            <span>E-mail</span>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>NogDev</span>
+      <span>© 2026 · Entrega e evolução de produtos</span>
     </footer>
-    <a href="#principal" class="btn-topo">
-      <span class="elemento-flutuante"> &#128070;</span>
-    </a>
+    <script src="script.js"></script>
   </body>
-  <script src="script.js"></script>
 </html>
